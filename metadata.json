@@ -1,0 +1,6 @@
+{
+  "name": "Knowledge Quest",
+  "description": "Plataforma de jogo de perguntas e respostas com progressão RPG, 2.000 fases, atributos, desafios de especialista e ranking global online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

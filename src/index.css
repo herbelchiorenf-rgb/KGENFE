@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --kq-canvas: #03090d;
+    --kq-surface-1: #071219;
+    --kq-surface-2: #0a1922;
+    --kq-border: rgba(148, 163, 184, 0.12);
+    --kq-border-accent: rgba(16, 185, 129, 0.28);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--kq-canvas);
+    color: #f1f5f9;
+    overflow-x: hidden;
+    letter-spacing: 0.005em;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid rgba(52, 211, 153, 0.85);
+    outline-offset: 2px;
+  }
+}
+
+/* Precision architectural dark clinical surfaces (single-elevation depth) */
+.kq-surface {
+  background: linear-gradient(180deg, rgba(10, 24, 32, 0.94) 0%, rgba(6, 15, 21, 0.97) 100%);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.045),
+    0 14px 32px -22px rgba(0, 0, 0, 0.85);
+}
+
+.kq-surface-elevated {
+  background: linear-gradient(165deg, rgba(12, 31, 40, 0.96) 0%, rgba(6, 18, 25, 0.98) 100%);
+  border: 1px solid rgba(16, 185, 129, 0.24);
+  box-shadow:
+    inset 0 1px 0 rgba(167, 243, 208, 0.12),
+    0 24px 52px -24px rgba(0, 0, 0, 0.9);
+}
+
+.kq-cta-primary {
+  background: linear-gradient(180deg, #10b981 0%, #059669 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 12px 28px -10px rgba(16, 185, 129, 0.52);
+}
+
+.kq-cta-primary:hover {
+  background: linear-gradient(180deg, #34d399 0%, #10b981 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 16px 34px -10px rgba(16, 185, 129, 0.62);
+}
+
+/* Clean, serene clinical hospital canvas */
+.kq-bg-grid {
+  background-color: #040c11;
+  background-image:
+    radial-gradient(ellipse 70% 42% at 24% -6%, rgba(16, 185, 129, 0.1), transparent 64%),
+    radial-gradient(ellipse 52% 36% at 82% 4%, rgba(20, 184, 166, 0.08), transparent 60%);
+}
+
+/* Crisp custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #03090d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(52, 211, 153, 0.4);
+}
+
+/* Safe-area padding for mobile notched displays & Android/iOS PWA standalone mode */
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Touch-first instant tap response & smooth hidden horizontal scrollbars */
+button,
+a,
+[role='button'] {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

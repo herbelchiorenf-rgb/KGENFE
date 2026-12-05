@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b2a34"/>
+      <stop offset="100%" stop-color="#041016"/>
+    </linearGradient>
+    <linearGradient id="cross" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#10b981" stroke-opacity="0.28" stroke-width="8"/>
+  <!-- Medical Cross -->
+  <rect x="210" y="106" width="92" height="300" rx="28" fill="url(#cross)"/>
+  <rect x="106" y="210" width="300" height="92" rx="28" fill="url(#cross)"/>
+  <!-- Crisp Clinical Heartbeat Pulse Line -->
+  <path d="M126 256 H196 L224 198 L260 318 L292 232 L314 256 H386" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
